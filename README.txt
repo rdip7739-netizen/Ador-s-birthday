@@ -1,4 +1,4 @@
-# BTS Birthday Surprise Website
+# Ador Birthday Surprise Website
 
 A responsive static birthday website. Before **14 December 2026, 12:00 AM Bangladesh time**, it shows a live Days / Hours / Minutes / Seconds countdown. From that moment onward, it automatically switches to the birthday celebration and stays there.
 
