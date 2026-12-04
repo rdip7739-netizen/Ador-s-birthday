@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171326">
+  <meta name="description" content="A birthday surprise made with love for BTS.">
+  <title>For BTS — A Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div id="confetti-layer" aria-hidden="true"></div>
+  <main>
+    <section id="countdown-screen" class="screen countdown-screen">
+      <div class="countdown-inner">
+        <div class="eyebrow">✦ Made For ADORIIIIII ✦</div>
+        <div class="countdown-ribbon">Be happy always</div>
+        <h1>Something special<br><em>is waiting for you.</em></h1>
+        <p class="countdown-copy">A little countdown for a girl who deserves a whole lot of magic.</p>
+        <div class="countdown-photos" aria-label="Two little photo previews">
+          <figure class="mini-photo mini-one"><img src="assets/sister-4.jpeg" alt="A little preview photo"><figcaption>♡ a little memory</figcaption></figure>
+          <figure class="mini-photo mini-two"><img src="assets/sister-6.jpeg" alt="Another little preview photo"><figcaption>♡ just for you</figcaption></figure>
+        </div>
+        <div class="countdown" aria-label="Countdown to 14 December">
+          <div><strong id="days">--</strong><span>DAYS</span></div><i>:</i>
+          <div><strong id="hours">--</strong><span>HOURS</span></div><i>:</i>
+          <div><strong id="minutes">--</strong><span>MINUTES</span></div><i>:</i>
+          <div><strong id="seconds">--</strong><span>SECS</span></div>
+        </div>
+        <div class="date-pill">♡ &nbsp; 14 DECEMBER 2026 &nbsp; ♡</div>
+        <p class="countdown-foot">Come back when the clock turns 12. Your little universe will open. ✨</p>
+      </div>
+    </section>
+
+    <section id="birthday-screen" class="birthday-screen hidden" aria-live="polite">
+      <div class="story-progress" id="story-progress" aria-label="Birthday story progress"></div>
+
+      <article class="story-page page-one active" data-page="0">
+        <div class="page-kicker">THE DAY HAS FINALLY ARRIVED</div>
+        <div class="hero-orbit">✦</div>
+        <p class="script-line">today is yours</p>
+        <h1>Happy Birthday,<br><em>Ador!</em></h1>
+        <p class="page-lead">To my forever favourite sister — may your day feel as beautiful as your heart.</p>
+        <div class="hero-photo-stack">
+          <figure class="hero-polaroid"><img src="assets/sister-1.jpeg" alt="A favourite photo of BTS"><figcaption>the girl of the day ♡</figcaption></figure>
+          <span class="floating-star star-a">✧</span><span class="floating-star star-b">✦</span><span class="floating-heart">♡</span>
+        </div>
+        <div class="page-count">01 / 05</div>
+        <button class="next-button" data-next>Open your memories <span>→</span></button>
+      </article>
+
+      <article class="story-page page-two" data-page="1">
+        <div class="page-kicker">A LITTLE TRIP DOWN MEMORY LANE</div>
+        <p class="script-line">moments & magic</p>
+        <h2>Every picture<br>holds a little <em>story.</em></h2>
+        <p class="page-lead">And every memory with you is worth keeping close.</p>
+        <div class="memory-collage collage-three">
+          <figure class="memory-card memory-a"><img src="assets/sister-2.jpeg" alt="Memory photo"><figcaption>sweet moments</figcaption></figure>
+          <figure class="memory-card memory-b"><img src="assets/sister-3.jpeg" alt="Memory photo"><figcaption>little joys</figcaption></figure>
+          <figure class="memory-card memory-c"><img src="assets/sister-6.jpeg" alt="Memory photo"><figcaption>always us</figcaption></figure>
+        </div>
+        <div class="page-count">02 / 05</div>
+        <button class="next-button" data-next>There is more <span>→</span></button>
+      </article>
+
+      <article class="story-page page-three" data-page="2">
+        <div class="page-kicker">A NOTE FROM YOUR BROTHER</div>
+        <div class="letter-sparkle">✧</div>
+        <p class="script-line">from my heart</p>
+        <h2>To my dearest<br><em>BTS,</em></h2>
+        <div class="letter-card">
+          <p>Happy Birthday! ❤️</p>
+          <p>I may not say it every day, but having you as my sister is one of the greatest blessings in my life. You bring your own kind of happiness, warmth and magic to our family.</p>
+          <p>I wish you endless happiness, good health, beautiful opportunities and the courage to chase every dream in your heart.Study hard, sister. Become successful in life and make Hamid Mia proud and happy ❤️ .</p>
+          <p>No matter how much we grow or where life takes us, you will always have a special place in my heart. Keep shining, keep smiling, and never forget how loved you are.</p>
+          <div class="letter-sign">With all my love,<br><strong>Your brother</strong> ♡</div>
+        </div>
+        <div class="page-count">03 / 05</div>
+        <button class="next-button" data-next>One more little surprise <span>→</span></button>
+      </article>
+
+      <article class="story-page page-four" data-page="3">
+        <div class="page-kicker">A FEW MORE REASONS TO CELEBRATE YOU</div>
+        <p class="script-line">your kind of beautiful</p>
+        <h2>Keep this day<br><em>forever.</em></h2>
+        <p class="page-lead">A few more snapshots of a person who makes life brighter.</p>
+        <div class="photo-grid">
+          <figure><img src="assets/sister-7.jpeg" alt="Birthday photo"></figure>
+          <figure><img src="assets/sister-9.jpeg" alt="Birthday photo"></figure>
+          <figure><img src="assets/sister-10.jpeg" alt="Birthday photo"></figure>
+          <figure><img src="assets/sister-11.jpeg" alt="Birthday photo"></figure>
+          <figure><img src="assets/sister-12.jpeg" alt="Birthday photo"></figure>
+        </div>
+        <div class="page-count">04 / 05</div>
+        <button class="next-button" data-next>Save the final wish <span>→</span></button>
+      </article>
+
+      <article class="story-page page-five" data-page="4">
+        <div class="page-kicker">A WISH THAT LASTS ALL YEAR</div>
+        <div class="final-moon">☾</div>
+        <p class="script-line">shine on, birthday girl</p>
+        <h2>May life give you<br><em>every reason to smile.</em></h2>
+        <div class="final-photo-pair">
+          <figure class="final-photo final-photo-left"><img src="assets/sister-13.jpeg" alt="Birthday memory"></figure>
+          <figure class="final-photo final-photo-right"><img src="assets/sister-14.jpeg" alt="Birthday memory"></figure>
+        </div>
+        <p class="final-message">You are loved more than words can say. Never stop being wonderfully you.</p>
+        <div class="last-photo"><img src="assets/sister-15.jpeg" alt="One last birthday memory"></div>
+        <div class="final-date">14 · 12 · 2026</div>
+        <div class="page-count">05 / 05</div>
+        <button id="replay-button" class="next-button replay-button">See it again <span>↻</span></button>
+        <div class="brother-sign">made with love, by your brother ♡</div>
+      </article>
+
+      <div class="story-controls"><button id="prev-button" class="nav-button" aria-label="Previous screen">←</button><span id="screen-label">A birthday for BTS</span><button id="next-control" class="nav-button" aria-label="Next screen">→</button></div>
+    </section>
+  </main>
+</body>
+</html>
